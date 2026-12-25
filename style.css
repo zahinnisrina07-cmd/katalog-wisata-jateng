@@ -1,0 +1,820 @@
+
+/* =====================================
+   JELAJAH JATENG
+   CSS WEBSITE
+===================================== */
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #F4F0E7;
+    --white: #FFFFFF;
+    --sage: #879B82;
+    --dark-green: #344536;
+    --brown: #806B55;
+    --light-sage: #E8EDE4;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-green);
+}
+
+/* =====================================
+   HALAMAN LOGIN
+===================================== */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.login-box h1 {
+    text-align: center;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    text-align: center;
+    color: var(--brown);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.login-subtitle {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #DDD8CC;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: var(--sage);
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background-color: var(--sage);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.login-box button:hover {
+    background-color: var(--dark-green);
+}
+
+.pesan-error {
+    background-color: #FCE8E6;
+    color: #A33A32;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* =====================================
+   HEADER DASHBOARD
+===================================== */
+
+.header {
+    background-color: var(--white);
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #EAE5DB;
+}
+
+.logo h2 {
+    color: var(--dark-green);
+    font-size: 25px;
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-menu a {
+    text-decoration: none;
+    color: var(--dark-green);
+    font-size: 14px;
+}
+
+.telusuri {
+    font-weight: bold;
+}
+
+.admin-name {
+    background-color: var(--light-sage);
+    padding: 9px 17px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.logout {
+    background-color: var(--sage);
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+/* =====================================
+   HERO JATENG GAYENG
+===================================== */
+
+.hero {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--brown);
+    font-size: 15px;
+}
+
+/* =====================================
+   LAYOUT UTAMA
+===================================== */
+
+.main-container {
+    display: flex;
+    gap: 25px;
+    padding: 10px 5% 40px;
+    align-items: flex-start;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: var(--white);
+    padding: 25px 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.sidebar h3 {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.menu-filter {
+    margin-bottom: 22px;
+}
+
+.menu-filter label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.menu-filter select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #DDD8CC;
+    border-radius: 8px;
+    background-color: white;
+    color: var(--dark-green);
+    outline: none;
+}
+
+.menu-koleksi {
+    display: block;
+    text-decoration: none;
+    color: var(--dark-green);
+    background-color: var(--light-sage);
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* =====================================
+   KONTEN DASHBOARD
+===================================== */
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.welcome {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.welcome h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: var(--brown);
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.welcome span {
+    color: var(--sage);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* =====================================
+   KATALOG WISATA
+===================================== */
+
+.katalog {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 14px;
+    min-height: 230px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.katalog-heading h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.katalog-heading p {
+    color: var(--brown);
+    font-size: 14px;
+}
+
+.katalog-kosong {
+    text-align: center;
+    padding: 55px 10px;
+    color: var(--brown);
+}
+
+.katalog-kosong p {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.katalog-kosong span {
+    font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .header-menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+    }
+}
+
+
+/* TOMBOL TAMBAH WISATA */
+.btn-tambah {
+    display: inline-block;
+    background: #344536;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-tambah:hover {
+    background: #526b54;
+}
+
+/* GRID KATALOG */
+.katalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+/* KARTU WISATA */
+.wisata-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.wisata-card:hover {
+    transform: translateY(-4px);
+}
+
+/* FOTO WISATA */
+.wisata-image {
+    width: 100%;
+    height: 170px;
+    background: #E8EDE4;
+}
+
+.wisata-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gambar-kosong {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #879B82;
+    font-size: 14px;
+}
+
+/* INFORMASI WISATA */
+.wisata-info {
+    padding: 18px;
+}
+
+.wisata-kategori {
+    display: inline-block;
+    background: #E8EDE4;
+    color: #526b54;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.wisata-info h3 {
+    color: #344536;
+    margin: 12px 0 8px;
+}
+
+.wisata-kota {
+    color: #806B55;
+    font-size: 13px;
+}
+
+.wisata-deskripsi {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+.wisata-harga {
+    color: #344536;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* IKON HAPUS WISATA */
+.wisata-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+
+/* IKON HAPUS DI KANAN BAWAH KARTU */
+.wisata-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+.btn-hapus {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FCE8E8;
+    color: #D62828;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-hapus:hover {
+    background: #D62828;
+    color: white;
+}
+
+.btn-hapus svg {
+    width: 19px;
+    height: 19px;
+}
+
+
+/* HALAMAN DETAIL WISATA */
+
+.detail-banner {
+    width: 100%;
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+    background: #344536;
+}
+
+.detail-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.detail-banner-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 55px 7%;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.7)
+    );
+    color: white;
+}
+
+.detail-banner-overlay span {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.detail-banner-overlay h1 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.detail-banner-overlay p {
+    font-size: 16px;
+}
+
+.detail-banner-kosong {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.detail-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.detail-informasi {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.detail-heading h2 {
+    color: #344536;
+    margin-top: 12px;
+}
+
+.detail-deskripsi,
+.detail-data {
+    margin-top: 30px;
+}
+
+.detail-deskripsi h3,
+.detail-data h3 {
+    color: #344536;
+    margin-bottom: 15px;
+}
+
+.detail-deskripsi p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.detail-data-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-data-item span {
+    color: #806B55;
+    font-size: 13px;
+}
+
+.detail-data-item p {
+    color: #344536;
+    margin-top: 6px;
+}
+
+.detail-testimoni {
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 14px;
+}
+
+.detail-testimoni h2 {
+    color: #344536;
+}
+
+.detail-testimoni > p {
+    color: #777;
+    margin-top: 10px;
+}
+
+.testimoni-kosong {
+    background: #F4F0E7;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: #806B55;
+    text-align: center;
+}
+
+.btn-kembali {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: #344536;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn-kembali:hover {
+    background: #526b54;
+}
+
+@media (max-width: 768px) {
+    .detail-banner {
+        height: 300px;
+    }
+
+    .detail-banner-overlay {
+        padding: 25px;
+    }
+
+    .detail-banner-overlay h1 {
+        font-size: 27px;
+    }
+
+    .detail-container {
+        padding: 0 15px;
+    }
+
+    .detail-informasi,
+    .detail-testimoni {
+        padding: 20px;
+    }
+}
+
+
+/* KARTU KATALOG YANG BISA DIKLIK */
+.wisata-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.wisata-link:hover h3 {
+    color: #879B82;
+}
+
+.wisata-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.wisata-info {
+    flex: 1;
+}
+
+
+/* TOMBOL EDIT DI KIRI ATAS FOTO */
+.wisata-image {
+    position: relative;
+}
+
+.btn-edit {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E8EDE4;
+    color: #344536;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-edit:hover {
+    background: #344536;
+    color: white;
+}
+
+.btn-edit svg {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* FORM EDIT DATA WISATA */
+
+.detail-informasi form {
+    max-width: 750px;
+    margin-top: 28px;
+}
+
+.detail-informasi form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #344536;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.detail-informasi form input:not([type="file"]),
+.detail-informasi form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #D9DED5;
+    border-radius: 8px;
+    background: #FAFAF7;
+    color: #344536;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.detail-informasi form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.detail-informasi form input:focus,
+.detail-informasi form textarea:focus {
+    border-color: #879B82;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(135,155,130,0.15);
+}
+
+.detail-informasi form input[type="file"] {
+    display: block;
+    margin: 10px 0 22px;
+    font-size: 13px;
+}
+
+.detail-informasi form img {
+    width: 220px !important;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+.detail-informasi form button {
+    padding: 13px 22px;
+    margin-top: 25px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #344536;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.detail-informasi form button:hover {
+    background: #526B54;
+}
+
+.detail-informasi form .btn-kembali {
+    margin-top: 25px;
+    padding: 13px 22px;
+    font-size: 14px;
+}
+
+
+/* TOMBOL FAVORIT DI KANAN ATAS FOTO */
+.btn-favorit {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: #E53935;
+    border: 1px solid #E53935;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.2s;
+    z-index: 2;
+}
+
+.btn-favorit svg {
+    width: 19px;
+    height: 19px;
+    fill: white;
+    stroke: #E53935;
+    stroke-width: 2;
+}
+
+.btn-favorit.aktif {
+    background: white;
+    color: #E53935;
+}
+
+.btn-favorit.aktif svg {
+    fill: #E53935;
+    stroke: #E53935;
+}
+
+.btn-favorit:hover {
+    transform: scale(1.1);
+}
